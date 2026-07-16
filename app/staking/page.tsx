@@ -13,7 +13,7 @@ export default function StakingPage() {
       <div className="max-w-2xl">
         <Badge variant="gold">Yield engine</Badge>
         <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Stake and earn, transparently</h1>
-        <p className="mt-4 text-muted-foreground">Put idle assets to work with on-chain-verifiable rewards. Lockups and rates shown are illustrative demo values.</p>
+        <p className="mt-4 text-muted-foreground">Put idle assets to work with on-chain-verifiable rewards.</p>
       </div>
 
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

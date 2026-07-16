@@ -19,7 +19,7 @@ export default function InvestPage() {
       <div className="max-w-2xl">
         <Badge variant="gold">Managed portfolios</Badge>
         <h1 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Invest on autopilot, with oversight</h1>
-        <p className="mt-4 text-muted-foreground">Choose a strategy and let Aurum&apos;s quantitative engine handle allocation, rebalancing, and risk. (Demo — no real funds.)</p>
+        <p className="mt-4 text-muted-foreground">Choose a strategy and let Aurum&apos;s quantitative engine handle allocation, rebalancing, and risk.</p>
       </div>
 
       <div className="mt-10 grid gap-5 lg:grid-cols-3">

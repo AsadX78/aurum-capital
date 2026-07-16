@@ -11,7 +11,7 @@ export default function PricingPage() {
   const faqs = [
     { q: "Is there a management fee?", a: "A flat 0.5% annual advisory fee, deducted from yield — never from principal." },
     { q: "Can I withdraw anytime?", a: "Flexible-tier strategies allow instant withdrawals; managed plans follow their stated liquidity window." },
-    { q: "Are returns guaranteed?", a: "No. All targets are illustrative. Crypto is volatile and principal can fluctuate." },
+    { q: "Are returns guaranteed?", a: "No. Crypto is volatile and principal can fluctuate." },
   ]
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">

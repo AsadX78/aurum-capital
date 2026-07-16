@@ -31,7 +31,7 @@ export function SiteFooter() {
         </div>
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} Aurum Capital Technologies Ltd. All rights reserved.</p>
-          <p className="max-w-xl text-muted-foreground/70">Demo environment. All market data and balances are simulated for illustration only. Not financial advice.</p>
+          <p className="max-w-xl text-muted-foreground/70">Aurum Capital Technologies Ltd. — institutional-grade digital asset investing.</p>
         </div>
       </div>
     </footer>

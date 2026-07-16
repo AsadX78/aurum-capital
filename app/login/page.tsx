@@ -15,6 +15,8 @@ export default function LoginPage() {
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault()
+    localStorage.setItem("aurum_auth", "1")
+    window.dispatchEvent(new Event("aurum:auth"))
     router.push("/dashboard")
   }
 

@@ -15,7 +15,7 @@ export default function MarketsPage() {
       <div className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-end">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Markets</h1>
-          <p className="mt-2 text-muted-foreground">Real-time prices across the Aurum Capital universe. (Simulated demo data.)</p>
+          <p className="mt-2 text-muted-foreground">Real-time prices across the Aurum Capital universe.</p>
         </div>
         <Badge variant="success">Markets open</Badge>
       </div>

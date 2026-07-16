@@ -16,13 +16,26 @@ const links = [
 export function SiteHeader() {
   const [open, setOpen] = React.useState(false)
   const [scrolled, setScrolled] = React.useState(false)
+  const [authed, setAuthed] = React.useState(false)
 
   React.useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12)
     onScroll()
     window.addEventListener("scroll", onScroll)
-    return () => window.removeEventListener("scroll", onScroll)
+    const sync = () => setAuthed(localStorage.getItem("aurum_auth") === "1")
+    sync()
+    window.addEventListener("aurum:auth", sync)
+    return () => {
+      window.removeEventListener("scroll", onScroll)
+      window.removeEventListener("aurum:auth", sync)
+    }
   }, [])
+
+  function logout() {
+    localStorage.removeItem("aurum_auth")
+    window.dispatchEvent(new Event("aurum:auth"))
+    window.location.href = "/"
+  }
 
   return (
     <header className={cn("sticky top-0 z-50 w-full transition-all", scrolled ? "glass border-b border-white/10" : "bg-transparent")}>
@@ -39,12 +52,23 @@ export function SiteHeader() {
           ))}
         </nav>
         <div className="hidden items-center gap-2 md:flex">
-          <Button asChild variant="ghost" size="sm">
-            <Link href="/login">Sign in</Link>
-          </Button>
-          <Button asChild variant="gold" size="sm">
-            <Link href="/register">Get started</Link>
-          </Button>
+          {authed ? (
+            <>
+              <Button asChild variant="ghost" size="sm">
+                <Link href="/dashboard">Dashboard</Link>
+              </Button>
+              <Button variant="gold" size="sm" onClick={logout}>Sign out</Button>
+            </>
+          ) : (
+            <>
+              <Button asChild variant="ghost" size="sm">
+                <Link href="/login">Sign in</Link>
+              </Button>
+              <Button asChild variant="gold" size="sm">
+                <Link href="/register">Get started</Link>
+              </Button>
+            </>
+          )}
         </div>
         <button className="md:hidden text-foreground" onClick={() => setOpen(!open)} aria-label="Menu">
           <span className="block h-0.5 w-6 bg-current" />
@@ -61,8 +85,17 @@ export function SiteHeader() {
               </Link>
             ))}
             <div className="mt-2 flex gap-2">
-              <Button asChild variant="outline" size="sm" className="flex-1"><Link href="/login">Sign in</Link></Button>
-              <Button asChild variant="gold" size="sm" className="flex-1"><Link href="/register">Get started</Link></Button>
+              {authed ? (
+                <>
+                  <Button asChild variant="outline" size="sm" className="flex-1"><Link href="/dashboard">Dashboard</Link></Button>
+                  <Button variant="gold" size="sm" className="flex-1" onClick={logout}>Sign out</Button>
+                </>
+              ) : (
+                <>
+                  <Button asChild variant="outline" size="sm" className="flex-1"><Link href="/login">Sign in</Link></Button>
+                  <Button asChild variant="gold" size="sm" className="flex-1"><Link href="/register">Get started</Link></Button>
+                </>
+              )}
             </div>
           </nav>
         </div>

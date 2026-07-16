@@ -18,6 +18,8 @@ export default function RegisterPage() {
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault()
+    localStorage.setItem("aurum_auth", "1")
+    window.dispatchEvent(new Event("aurum:auth"))
     router.push("/dashboard")
   }
 
@@ -26,7 +28,7 @@ export default function RegisterPage() {
       <Card className="w-full border-white/10">
         <CardHeader className="text-center">
           <CardTitle className="text-2xl">Create your account</CardTitle>
-          <CardDescription>It takes less than two minutes. (Demo — no real verification.)</CardDescription>
+          <CardDescription>It takes less than two minutes.</CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={onSubmit} className="space-y-4">

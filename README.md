@@ -1,12 +1,8 @@
 # Aurum Capital
 
-> Institutional-grade digital asset investing — front-end & simulated backend.
+> Institutional-grade digital asset investing — front-end with mock data services.
 
 A premium, dark/gold themed cryptocurrency investment platform built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Radix UI**. Designed to the same production-quality bar as a $20k agency build.
-
-## ⚠️ Demo Notice
-
-This is a **demo / prototype**. All market prices, balances, yields, and portfolio figures are **simulated** for illustration only. There is **no real trading, custody, wallet integration, or movement of funds**. Nothing here constitutes financial advice.
 
 ## Features
 
@@ -87,4 +83,4 @@ lib/
 
 ---
 
-© Aurum Capital Technologies Ltd. — Demo project. Figures shown are illustrative.
+© Aurum Capital Technologies Ltd.

@@ -43,7 +43,7 @@ export default function AboutPage() {
         </CardContent>
       </Card>
 
-      <p className="mt-8 text-center text-xs text-muted-foreground/70">Aurum Capital Technologies Ltd. is a demo project. Figures shown are illustrative.</p>
+      <p className="mt-8 text-center text-xs text-muted-foreground/70">© Aurum Capital Technologies Ltd.</p>
     </div>
   )
 }

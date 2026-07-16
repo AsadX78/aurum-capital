@@ -28,7 +28,7 @@ export default function DashboardPage() {
       <div className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-center">
         <div>
           <h1 className="text-2xl font-bold tracking-tight">Portfolio</h1>
-          <p className="text-sm text-muted-foreground">Demo account · data simulated</p>
+          <p className="text-sm text-muted-foreground">Welcome back to your portfolio</p>
         </div>
         <div className="flex gap-2">
           <Button asChild variant="outline" size="sm"><Link href="/markets">Buy / Sell</Link></Button>
